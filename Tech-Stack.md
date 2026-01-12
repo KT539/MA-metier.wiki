@@ -1,6 +1,6 @@
 Backend: javascript (Express)
 
-Frontend: html/css (Bootstrap)
+Frontend: html/css
 
 IDE: IntelliJ IDEA v. 2025.2
 
