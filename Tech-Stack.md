@@ -1,11 +1,11 @@
 Backend: javascript (Express)
 
-Frontend: html/css
+Frontend: html/custom css
 
-IDE: IntelliJ IDEA v. 2025.2
+IDE: IntelliJ IDEA / WebStorm
 
 Package manager: NPM v. 11.6.2
 
-Database: SQLite
+Database: MySQL
 
 Versioning: Git v. 2.51.2
