@@ -2,4 +2,4 @@
 
 ---
 
-## **Membres de l'équipe: Kilian Testard, Niels Delafontaine, Julie Rossi, Edward Stewart**
+## Membres de l'équipe: Kilian Testard, Niels Delafontaine, Julie Rossi, Edward Stewart
