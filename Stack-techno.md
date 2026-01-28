@@ -8,11 +8,11 @@
 
 - **OS de développement:** Windows 11
 
-- **Package manager:** NPM v. 11.6.2
+- **Package manager:** NPM (v. 11.6.2)
 
 - **Base de données:** MySQL (v. 8.0.44)
 
-- **Versioning:** Git v. 2.51.2
+- **Versioning:** Git (v. 2.51.2)
 
 - **Dépendances importantes:** bcrypt, mysql2, dotenv
 
