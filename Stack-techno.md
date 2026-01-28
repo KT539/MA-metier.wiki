@@ -10,7 +10,7 @@
 
 - **Package manager:** NPM v. 11.6.2
 
-- **Base de données:** MySQL
+- **Base de données:** MySQL (v. 8.0.44)
 
 - **Versioning:** Git v. 2.51.2
 
