@@ -1,3 +1,3 @@
-Project: École d'Echallens, Jeux Logico Mathématiques
+# **Projet: École d'Echallens, Jeux Logico Mathématiques**
 
-Group Members: Kilian Testard, Niels Delafontaine, Julie Rossi, Edward Stewart
+## **Membres de l'équipe: Kilian Testard, Niels Delafontaine, Julie Rossi, Edward Stewart**
