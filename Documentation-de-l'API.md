@@ -27,6 +27,8 @@ Enregistre le résultat d’un élève.</p>
   </span><span><span class="hljs-attr">"studentId"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-number">1</span></span><span><span class="hljs-punctuation">,</span></span><span>
   </span><span><span class="hljs-attr">"levelId"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-number">10</span></span><span><span class="hljs-punctuation">,</span></span><span>
   </span><span><span class="hljs-attr">"isSuccess"</span></span><span><span class="hljs-punctuation">:</span></span><span> </span><span><span class="hljs-literal"><span class="hljs-keyword">true</span></span></span><span>
-</span><span><span class="hljs-punctuation">}</span></span></span></code></div></div></pre><!--EndFragment-->
+</span><span><span class="hljs-punctuation">}</span></span><span>
+</span></span></code></div></div></pre>
+<!--EndFragment-->
 </body>
 </html>
